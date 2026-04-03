@@ -1,22 +1,22 @@
 {
-    "name": "basic-labs-guide",
-    "version": "0.1.0",
-    "private": true,
-    "scripts": {
-        "dev": "next dev",
-        "build": "next build",
-        "start": "next start"
-    },
-    "dependencies": {
-        "@supabase/supabase-js": "^2.99.1",
-        "@vercel/analytics": "^2.0.0",
-        "chart.js": "^4.5.1",
-        "chartjs-plugin-zoom": "^2.2.0",
-        "katex": "^0.16.28",
-        "next": "^15.1.7",
-        "react": "^19.0.0",
-        "react-chartjs-2": "^5.3.1",
-        "react-dom": "^19.0.0",
-        "react-katex": "^3.1.0"
-    }
+  "name": "basic-labs-guide",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.1",
+    "@vercel/analytics": "^2.0.0",
+    "chart.js": "^4.5.1",
+    "chartjs-plugin-zoom": "^2.2.0",
+    "katex": "^0.16.28",
+    "next": "^15.1.7",
+    "react": "^19.0.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^19.0.0",
+    "react-katex": "^3.1.0"
+  }
 }
